@@ -115,6 +115,12 @@ The JSON can store the following list of directives. Everything else is ignored.
 
 * **discogs_auth_token** (_string_) - If download_artwork is true the server will try to find artist artwork in the Discogs database. In order for this to work an authentication is required with their API. This here must be a personal access token. In effect the server will make requests on your behalf. See the [Discogs API docs](https://www.discogs.com/developers/#page:authentication,header:authentication-discogs-auth-flow) for more information on how to generate your own token.
 
+* **max_artwork_upload_size** (_integer_) - The maximum allowed file size for uploaded artwork. Defaults to 5242880 (5MB) when not set.
+
+* **max_artwork_pixels** (_integer_) - The maximum number of pixels allowed for uploaded artwork. This is the height of images multiplied by their width. When not set defaults to 16777216 (16 megapixels) which is equivalent to an image with dimensions 4096x4096.
+
+* **access_log** (_boolean_) - If set to `true`, logs will include a line for every HTTP request handled by the server. Defaults to `false`.
+
 ### Danger Zone
 
 You are discouraged to touch any of the following directives. But if you really need want to, read the following carefully.
